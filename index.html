@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início - Pixel Logic</title>
+    <style>
+    /* Fundo azul-marinho em toda a página (remove a parte branca/cinza de baixo) */
+    html, body { 
+        font-family: Arial, sans-serif; 
+        margin: 0; 
+        padding: 0; 
+        background-color: #0b132b; 
+        color: #ffffff; 
+        text-align: center; 
+    }
+    
+    header { background: #050d1a; color: #fff; padding: 20px; border-bottom: 1px solid #1d3557; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; color: #64dfdf; }
+    
+    /* Secção do Banner */
+    .hero { padding: 40px 20px; background: #0b132b; color: #ffffff; }
+    .hero h2 { color: #ffffff; margin-bottom: 5px; font-size: 28px; }
+    .hero p { color: #d0d5dd; font-size: 16px; margin-bottom: 25px; }
+    .banner-container { max-width: 800px; margin: auto; border-radius: 10px; overflow: hidden; box-shadow: 0 8px 16px rgba(0,0,0,0.5); border: 1px solid #1d3557; }
+    .banner-container img { width: 100%; height: auto; display: block; }
+
+    /* Secção dos Destaques (agora também escura) */
+    .content { padding: 40px 20px; max-width: 1000px; margin: auto; background-color: #0b132b; }
+    .content h3 { color: #ffffff; font-size: 24px; }
+    .content p { color: #d0d5dd; }
+
+    .cards-container { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; margin-top: 25px; }
+    
+    /* Cartões escuros para combinar com o fundo */
+    .card { 
+        background: #1c2541; 
+        border-radius: 8px; 
+        box-shadow: 0 4px 12px rgba(0,0,0,0.4); 
+        width: 280px; 
+        padding: 20px; 
+        text-align: left; 
+        border: 1px solid #3a506b; 
+    }
+    .card h4 { color: #64dfdf; margin-top: 0; font-size: 18px; }
+    .card p { color: #b0c4de; font-size: 14px; line-height: 1.5; }
+    
+    /* Botões em azul vibrante */
+    .btn { display: inline-block; background: #4361ee; color: white; padding: 9px 16px; text-decoration: none; border-radius: 4px; margin-top: 10px; font-size: 14px; font-weight: bold; transition: background 0.3s; }
+    .btn:hover { background: #4895ef; }
+</style>
+</head>
+<body>
+
+    <header>
+        <h1>Pixel Logic</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produto.html">Produtos/Serviços</a>
+            <a href="login.html">Entrar</a>
+            <a href="new.html">Cadastrar</a>
+        </nav>
+    </header>
+
+    <!-- Banner de Oferta em Destaque -->
+    <div class="hero">
+        <h2>Super Oferta da Semana!</h2>
+        <p>Aproveite os nossos descontos exclusivos válidos por tempo limitado.</p>
+        
+        <div class="banner-container">
+            <!-- Altere 'oferta-banner.jpg' para o nome exato da sua imagem -->
+            <img src="pixellogic.png.png" alt="Banner de Ofertas Especiais">
+        </div>
+    </div>
+
+    <!-- Destaques e Cards -->
+    <div class="content">
+        <h3>Nossos Principais Destaques</h3>
+        <p>Confira abaixo as novidades preparadas especialmente para o seu negócio:</p>
+
+        <div class="cards-container">
+            <!-- Oferta 1 -->
+            <div class="card">
+                <h4>Pacote Promocional</h4>
+                <p>Aproveite o nosso serviço principal com 20% de desconto por tempo limitado.</p>
+                <a href="produto.html" class="btn">Ver Detalhes</a>
+            </div>
+
+            <!-- Oferta 2 -->
+            <div class="card">
+                <h4>Lançamento Exclusivo</h4>
+                <p>Conheça a nossa nova linha de soluções personalizadas para o seu negócio.</p>
+                <a href="produto.html" class="btn">Saiba Mais</a>
+            </div>
+
+            <!-- Oferta 3 -->
+            <div class="card">
+                <h4>Super Oferta</h4>
+                <p>Condições imperdíveis para novos clientes cadastrados na plataforma.</p>
+                <a href="new.html" class="btn">Aproveitar</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
